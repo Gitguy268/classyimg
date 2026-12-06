@@ -4,4 +4,4 @@ transformers==5.23.0
 Pillow>=13.0.0
 pyarrow>=18
 safetensors>=0.8.0
-sentencepiece>=0.2
+sentencepiece>=0.2.3
